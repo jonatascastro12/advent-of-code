@@ -1,0 +1,15 @@
+{
+  "name": "advent-of-code-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "bun scripts/new.ts",
+    "day": "bun scripts/run.ts",
+    "dev": "bun --watch scripts/run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+.env
+
+# Puzzle inputs are per-user and Advent of Code asks that they not be published.
+input.txt
